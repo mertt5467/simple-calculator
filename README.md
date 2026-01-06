@@ -8,14 +8,14 @@ Bu bir C kaynak kodudur, çalıştırmadan önce bilgisayarınızda derlemeniz g
 
 1.  **Projeyi bilgisayarınıza çekin:**
     ```bash
-    git clone [https://github.com/KULLANICI_ADIN/REPO_ISMI.git](https://github.com/KULLANICI_ADIN/REPO_ISMI.git)
-    cd REPO_ISMI
+    git clone https://github.com/mertt5467/simple-calculator.git
+    cd simple-calculator
     ```
 
 2.  **Kodu derleyin:**
     GCC veya herhangi bir C derleyicisi kullanabilirsiniz.
     ```bash
-    gcc main.c -o hesapmakinesi
+    gcc calculator.c -o hesapmakinesi
     ```
 
 3.  **Uygulamayı çalıştırın:**
