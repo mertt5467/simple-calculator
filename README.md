@@ -1,4 +1,4 @@
-# SimpleCalc-C
+# Simple Calculator
 
 C dili ile yazılmış, girilen iki sayı ile beş işlem yapabilen bir terminal hesap makinesidir.
 
